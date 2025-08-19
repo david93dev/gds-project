@@ -83,14 +83,14 @@ const Header = () => {
                 <button
                   key={item.name}
                   onClick={() => scrollToSection(item.href)}
-                  className="text-left text-muted-foreground hover:text-foreground transition-colors"
+                  className="text-gray-200 hover:text-slate-500 transition-colors text-left"
                 >
                   {item.name}
                 </button>
               ))}
               <Button 
                 onClick={() => scrollToSection("#contact")}
-                className="bg-gradient-primary hover:glow-primary w-full mt-4"
+                className="bg-gradient-to-r from-blue-600 to-blue-800 hover:scale-105 text-white"
               >
                 <Phone className="w-4 h-4 mr-2" />
                 Solicitar Demonstração
